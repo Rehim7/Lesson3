@@ -9,7 +9,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class DepartmentResponse {
     private Long id;
-    private String departmentName;
+    private String name;
     private String location;
     private String phoneNumber;
 
